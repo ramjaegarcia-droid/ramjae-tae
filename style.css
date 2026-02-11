@@ -1,0 +1,15 @@
+header {
+     display: flex;
+     background-color: grey;
+	 align-items: center;
+	 justify-content:center;
+	 flex-direction:column;
+}
+
+container{	
+	display:flex;
+	flex-direction: row;
+	justify-content: space around;
+	padding: 30px;
+	
+}
